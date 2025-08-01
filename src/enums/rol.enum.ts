@@ -1,5 +1,5 @@
 export enum Rol {
-    Admin = "ADMIN",
-    Usuario = "USUARIO",
-    Invitado = "INVITADO"
+    Admin = "Admin",
+    Usuario = "Usuario",
+    Cliente = "Cliente"
 }
